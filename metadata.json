@@ -1,0 +1,6 @@
+{
+  "name": "QuickBite Menu",
+  "description": "A high-performance, mobile-first restaurant menu with instant WhatsApp ordering and lazy-loaded media gallery.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
