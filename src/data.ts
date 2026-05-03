@@ -1,20 +1,26 @@
-import { AppData } from './types';
+import { AppData } from "./types";
 
 export const APP_DATA: AppData = {
   restaurant: {
-    name: "The Burger House and Crunchy Fried Chicken mirchaiya",
-    phone: "+977 9769793489",
-    phoneForDialing: "+977 9769793489",
-    address: "Mahendra Hwy, Mirchaiya 56500",
-    geoLocation: "The Burger House and Crunchy Fried Chicken mirchaiya",
+    name: "The burger house and crunchy fried chicken Golbazar",
+    phone: "+977 9818949651",
+    phoneForDialing: "+977 9818949651",
+    address: "6 GolBazar Rd, Golbazar 56500",
+    geoLocation: "The burger house and crunchy fried chicken Golbazar",
     email: "burgerhousemirchaiya@gamil.com",
-    description: "Authentic flavors served with love. Specializing in Momo, Chicken and traditional Nepali cuisine.",
+    description:
+      "Authentic flavors served with love. Specializing in Momo, Chicken and traditional Nepali cuisine.",
     openingHours: "9:30 AM - 9:30 PM",
-    heroImage: "/front.jpg",
+    heroImage: "/banner.jpg",
     socials: {
-      facebook: "https://www.facebook.com/profile.php?id=100090017860526",
+      facebook: "https://www.facebook.com/golbazarburgerhouse"
     }
   },
+  media: {
+    images: ["/offer.jpg", "/cute.jpg", "/happy.jpg"],
+    videos: ["/video.mp4", "/video1.mp4"]
+  },
+
   menu: [
     {
       id: "favourites",
@@ -25,61 +31,23 @@ export const APP_DATA: AppData = {
           name: "Momo",
           price: 160,
           description: "Hand-folded dumplings filled with love.",
-          image: "/momo.jpg",
+          image: "/momo.jpg"
         },
         {
           id: "f2",
-          name: "Chatpatte",
+          name: "Chowmein",
           price: 100,
-          description: "Special Chatpatte filled with spices.",
-          image: "/chatPatte.jpg",
+          description: "SPECIAL noodles filled with spices.",
+          image: "/chow.jpg"
         },
         {
           id: "f3",
-          name: "Fried Chicken",
+          name: "Chai ",
           price: 240,
-          description: "Chicken roasted with flavour of love.",
-          image: "/friedCh.jpg",
-        },
-        {
-          id: "f4",
-          name: "Burger",
-          price: 70,
-          description: "Burger filled with ingredients of love.",
-          image: "/burger.jpg",
-        }
-      ]
-    },
-    {
-      id: "drinks",
-      name: "Refreshing Drinks",
-      items: [
-        {
-          id: "d1",
-          name: "Latte",
-          price: "200",
-          description: "Hand made latte with decoration.",
-          image: "/latte.jpg",
-        },
-        {
-          id: "d2",
-          name: "Shake",
-          price: 250,
-          description: "Tasty drink with a blend of sweets.",
-          image: "/shake.jpg",
+          description: "Every Nepali's snd Indian's favourite thing.",
+          image: "/chai.jpg"
         }
       ]
     }
-  ],
-  media: {
-    images: [
-      "/birthday.jpg",
-      "/love.jpg"
-    ],
-    videos: [
-      "/video.mp4",
-      "/video1.mp4",
-      "/video2.mp4"
-    ]
-  }
+  ]
 };

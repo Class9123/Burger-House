@@ -165,6 +165,7 @@ export const GallerySection: React.FC = () => {
       </div>
 
       {/* VIDEO SECTION */}
+      {APP_DATA.media.videos?.length > 0 && (
       <div ref={containerRef} className="mb-12">
         <h2 className="text-3xl font-display font-bold mb-8 text-center">
           Our Tour
@@ -225,7 +226,7 @@ export const GallerySection: React.FC = () => {
               />
           ))}
         </div>
-      </div>
+      </div>)}
 
       {/* Visit Us */}
       <div className="bg-neutral-50 p-6 rounded-[32px] border border-neutral-100">
