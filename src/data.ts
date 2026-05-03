@@ -7,7 +7,7 @@ export const APP_DATA: AppData = {
     phoneForDialing: "+977 9818949651",
     address: "6 GolBazar Rd, Golbazar 56500",
     geoLocation: "The burger house and crunchy fried chicken Golbazar",
-    email: "burgerhousemirchaiya@gamil.com",
+    email: "burgerhousegolbazar@gamil.com",
     description:
       "Authentic flavors served with love. Specializing in Momo, Chicken and traditional Nepali cuisine.",
     openingHours: "9:30 AM - 9:30 PM",
